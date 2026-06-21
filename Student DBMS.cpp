@@ -26,7 +26,7 @@ public:
         try 
         {
             driver = get_mysql_driver_instance();
-            con = driver->connect("tcp://127.0.0.1:3306", "root", "Gevorgyan2003.13");
+            con = driver->connect("tcp://127.0.0.1:3306", "root", "Your password here");
             con->setSchema("StudentDBMS");
         }
         catch (SQLException& e) 
